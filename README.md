@@ -25,7 +25,6 @@ To make a production build: `npm run build`, and `npm run preview` to look at it
 | `/wide`    | Wide layout, always                            |
 | `/tablet`  | Tablet layout, always                          |
 | `/mobile`  | Mobile layout, always                          |
-| `/summary` | Order overview after pressing Checkout         |
 
 On `/`, the layout changes with the window width:
 
@@ -41,7 +40,7 @@ The widths come from the Figma frames. The tablet design is 1212px wide because 
 - Choose a monitoring plan, sensors and extras
 - Prices, savings and total update live
 - The selection is saved in the browser (`localStorage`)
-- Checkout opens the order overview. There is no real payment.
+- The Checkout button is only part of the design. There is no payment or order page.
 
 ## Folders
 
@@ -51,7 +50,7 @@ src/
   store.jsx         selection state and totals
   data.js           products, plans and prices
   components/       Layout, Review (summary), Qty, icons
-  pages/            BuildPage, SummaryPage
+  pages/            BuildPage
   styles/
     base.css        shared styles and the wide layout
     tablet.css      tablet only (starts with .tablet)

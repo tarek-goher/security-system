@@ -4,7 +4,6 @@ import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import { SelectionProvider } from "./store";
 import Layout from "./components/Layout";
 import BuildPage from "./pages/BuildPage";
-import SummaryPage from "./pages/SummaryPage";
 import "./styles/base.css";
 import "./styles/tablet.css";
 import "./styles/mobile.css";
@@ -22,7 +21,7 @@ ReactDOM.createRoot(document.getElementById("root")).render(
             <Route path="plan" element={<Navigate to="/cameras" replace />} />
             <Route path="sensors" element={<Navigate to="/cameras" replace />} />
             <Route path="extras" element={<Navigate to="/cameras" replace />} />
-            <Route path="summary" element={<SummaryPage />} />
+            <Route path="summary" element={<Navigate to="/cameras" replace />} />
           </Route>
           {/* Fixed layouts */}
           <Route element={<Layout forced="wide" />}>

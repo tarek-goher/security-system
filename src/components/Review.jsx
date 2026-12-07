@@ -1,5 +1,4 @@
 import React from "react";
-import { useNavigate } from "react-router-dom";
 import { useSelection } from "../store";
 import { asset, fmt } from "../data";
 import Qty from "./Qty";
@@ -41,7 +40,6 @@ function Line({ line, group, setQty }) {
 // Summary panel
 export default function Review() {
   const { groups, total, setQty } = useSelection();
-  const navigate = useNavigate();
   const empty = groups.every((g) => g.items.length === 0);
   // Total savings
   const savings = groups
@@ -89,7 +87,7 @@ export default function Review() {
         </div>
         <p className="note">Plan fees are billed monthly.</p>
         {savings > 0 && <p className="saving">Congrats! You're saving {fmt(savings)} on your security bundle!</p>}
-        <button className="checkout" disabled={empty} onClick={() => navigate("/summary")}>Checkout</button>
+        <button className="checkout" disabled={empty}>Checkout</button>
         <button type="button" className="save-later" disabled={empty}>Save my system for later</button>
       </div>
     </aside>
