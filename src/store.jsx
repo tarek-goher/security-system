@@ -1,7 +1,7 @@
 import React, { createContext, useContext, useEffect, useMemo, useState } from "react";
 import { CAMERAS, PLANS, SENSORS, EXTRAS } from "./data";
 
-const KEY = "security-system-v4";
+const KEY = "security-system-v5";
 const DEFAULTS = {
   cameras: { "cam-v4": 1, "cam-pan-v3": 2 },
   plan: "plan-unlimited",

@@ -978,12 +978,29 @@
 }
 
 .cam-floodlight-v2 .card-img img {
-  width: 342.42px;
-  height: 251px;
-  top: -55px;
-  left: -41px;
+  width: 160px;
+  height: 160px;
+  top: -8px;
+  left: 46px;
   object-fit: contain;
 }
+
+/* Floodlight card (wide) */
+.wide .cards .card.cam-floodlight-v2 .card-img { height: 152.1px; margin-bottom: 0; }
+.wide .cards .card.cam-floodlight-v2 .card-name { font-size: 16px; }
+.wide .cards .card.cam-floodlight-v2 .card-text { font-size: 12px; }
+.wide .cards .card.cam-floodlight-v2 .badge { top: 11px; left: 11px; width: 65px; justify-content: center; }
+.wide .cards .card.cam-floodlight-v2.is-selected { padding: 9px; }
+.wide .cards .card.cam-floodlight-v2.is-selected .badge { top: 9px; left: 9px; }
+
+/* Pan v3 card (wide) */
+.wide .cards .card.cam-pan-v3 .card-img { height: 152.1px; margin-bottom: 5px; }
+.wide .cards .card.cam-pan-v3 .card-img img { top: -3px; }
+.wide .cards .card.cam-pan-v3:not(.is-selected) { padding: 15px 11px; }
+.wide .cards .card.cam-pan-v3 .badge { top: 15px; left: 11px; width: 63px; justify-content: center; }
+.wide .cards .card.cam-pan-v3.is-selected .badge { top: 13px; left: 9px; }
+.wide .cards .card.cam-pan-v3 .chip { padding: 1px 5px; border-color: #ccc; }
+.wide .cards .card.cam-pan-v3 .chip.is-active { border-color: #0aa288; }
 
 .cam-doorbell .card-img img {
   width: 152.1px;
@@ -993,6 +1010,11 @@
   transform: translate(-50%, -50%);
   object-fit: contain;
 }
+
+/* Doorbell card (wide) */
+.wide .cards .card.cam-doorbell .card-img { height: 152.1px; margin-bottom: 7px; }
+.wide .cards .card.cam-doorbell .card-foot { gap: 46px; }
+.wide .cards .card.cam-doorbell.is-selected { padding: 9px; }
 
 .cam-battery-pro .card-img img {
   width: 101px;

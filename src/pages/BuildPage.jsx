@@ -47,10 +47,10 @@ function Swatch({ id, color }) {
   return <img src={asset(`products/${id}-${color.toLowerCase()}.png`)} alt="" onError={onError} />;
 }
 
-function CameraCard({ camera: c, qty, toggle, setQty }) {
+function CameraCard({ camera: c, framed, qty, toggle, setQty }) {
   const oldPrice = c.cardOldPrice ?? c.oldPrice;
   return (
-    <div className={`panel card ${c.id}${qty ? " is-selected" : ""}`}>
+    <div className={`panel card ${c.id}${framed ? " is-selected" : ""}`}>
       {c.save && <span className="badge">{c.save}</span>}
       <button type="button" className="card-btn" onClick={() => toggle("cameras", c.id)} aria-pressed={!!qty}>
         <span className="card-img">
@@ -119,8 +119,9 @@ export default function BuildPage() {
     <>
       <Step {...stepProps} number={1} id="cameras" title="Choose your cameras" summary={countOf("cameras")} tinted>
         <div className="cards">
-          {CAMERAS.map((c) => (
-            <CameraCard key={c.id} camera={c} qty={sel.cameras[c.id] || 0} toggle={toggle} setQty={setQty} />
+          {/* As in Figma: only the first two cards have the border */}
+          {CAMERAS.map((c, i) => (
+            <CameraCard key={c.id} camera={c} framed={i < 2} qty={sel.cameras[c.id] || 0} toggle={toggle} setQty={setQty} />
           ))}
         </div>
         <div className="next">

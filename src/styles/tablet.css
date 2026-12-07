@@ -126,7 +126,7 @@
 
 .tablet .cards .card.cam-pan-v3 .card-img img {
   position: absolute; top: 0; left: 0; width: 101px; height: 137px; max-width: none; max-height: none;
-  transform: none; object-fit: cover; border-radius: 5px;
+  transform: none; object-fit: contain; border-radius: 5px;
 }
 
 .tablet .cards .card.cam-floodlight-v2 { --tab-img: 100px; }
