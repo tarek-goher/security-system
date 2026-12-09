@@ -7,6 +7,7 @@ import BuildPage from "./pages/BuildPage";
 import "./styles/base.css";
 import "./styles/tablet.css";
 import "./styles/mobile.css";
+import "./styles/narrow.css";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>

@@ -30,9 +30,10 @@ On `/`, the layout changes with the window width:
 
 - 1440px and up: wide
 - 1212px to 1439px: tablet
-- under 1212px: mobile
+- 481px to 1211px: narrow (the wide design in one column, steps open)
+- 480px and under: mobile (the 390 phone design, steps closed)
 
-The widths come from the Figma frames. The tablet design is 1212px wide because the summary sits next to the steps, so there is no smaller layout between tablet and mobile.
+The widths come from the Figma frames. The tablet design is 1212px wide because the summary sits next to the steps, so below that the narrow layout is used. It has no Figma frame; it reuses the wide styles (`narrow.css`).
 
 ## What it does
 
@@ -55,6 +56,7 @@ src/
     base.css        shared styles and the wide layout
     tablet.css      tablet only (starts with .tablet)
     mobile.css      mobile only (starts with .mobile)
+    narrow.css      narrow windows, 481 to 1211px (starts with .narrow)
 public/
   fonts/            Outfit
   products/         product photos

@@ -1,0 +1,41 @@
+/* Narrow web windows (481 to 1211px): the wide design in one column, steps open.
+   Loaded last. Every rule starts with .narrow, so wide, tablet and the 390 phone design are not touched. */
+
+.narrow .page { padding: 32px 16px 56px; }
+
+/* Cards wrap onto rows instead of scrolling sideways */
+.narrow .cards {
+  flex-wrap: wrap;
+  justify-content: center;
+  overflow: visible;
+  scroll-snap-type: none;
+}
+
+/* Summary in one column */
+.narrow .summary {
+  grid-template-columns: minmax(0, 1fr);
+  column-gap: 0;
+  padding: 20px;
+}
+.narrow .sum-hint { max-width: none; }
+.narrow .sum-right { margin-top: 5px; }
+.narrow .line-name { font-size: 16px; }
+
+/* Guarantee: smaller seal, text takes the space left */
+.narrow .summary .guarantee { gap: 16px; max-width: none; }
+.narrow .seal,
+.narrow .seal img { flex-basis: 96px; width: 96px; height: 96px; }
+.narrow .guarantee > span:last-child { flex: 1 1 auto; width: auto; min-width: 0; font-size: 16px; }
+.narrow .guarantee-title { margin-bottom: 8px; font-size: 16px; }
+
+.narrow .total,
+.narrow .saving,
+.narrow .checkout { max-width: none; }
+
+@media (max-width: 600px) {
+  .narrow .steps .sec-title { font-size: 22px; }
+  .narrow .summary { padding: 16px 12px; }
+  .narrow .line-price { font-size: 14px; }
+  .narrow .line-name { font-size: 14px; }
+  .narrow .lines li { gap: 10px; }
+}
